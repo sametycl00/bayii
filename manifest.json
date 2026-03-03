@@ -1,0 +1,16 @@
+{
+  "name": "Bayi İşletim Sistemi (BOS)",
+  "short_name": "BayiOS",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e293b",
+  "description": "Su ve Tüp Bayi Yönetim Sistemi",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}
